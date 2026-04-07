@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 美东之旅 ✈️ 完整规划</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-deep: #080c14;
+  --bg: #0d1321;
+  --bg-card: #141c2e;
+  --bg-card-alt: #182035;
+  --bg-elevated: #1c2640;
+  --accent-sky: #5eead4;
+  --accent-blue: #60a5fa;
+  --accent-violet: #a78bfa;
+  --accent-rose: #fb7185;
+  --accent-amber: #fbbf24;
+  --accent-emerald: #34d399;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-dim: #64748b;
+  --border: #1e293b;
+  --border-light: #2d3a50;
+  --glass: rgba(20,28,46,0.75);
+  --radius: 16px;
+  --radius-sm: 10px;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Outfit','Noto Sans SC',sans-serif;
+  background:var(--bg-deep);
+  color:var(--text-primary);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ===== NAV ===== */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  background:rgba(8,12,20,0.85);
+  backdrop-filter:blur(20px);
+  border-bottom:1px solid var(--border);
+  padding:0 24px;
+  transition:all .3s;
+}
+.nav-inner{
+  max-width:1100px;margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;
+  height:56px;
+}
+.nav-logo{font-family:'DM Serif Display',serif;font-size:1.15em;color:var(--accent-sky);}
+.nav-links{display:flex;gap:4px;}
+.nav-links a{
+  color:var(--text-secondary);text-decoration:none;font-size:.82em;font-weight:500;
+  padding:6px 14px;border-radius:8px;transition:all .2s;
+}
+.nav-links a:hover{color:var(--text-primary);background:var(--bg-elevated);}
+@media(max-width:720px){.nav-links{display:none;}}
+
+/* ===== HERO ===== */
+.hero{
+  position:relative;min-height:520px;
+  display:flex;align-items:center;justify-content:center;
+  text-align:center;padding:100px 24px 60px;
+  overflow:hidden;
+}
+.hero-bg{
+  position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 80% 60% at 20% 40%,rgba(94,234,212,.07),transparent),
+    radial-gradient(ellipse 60% 50% at 80% 30%,rgba(167,139,250,.06),transparent),
+    radial-gradient(ellipse 50% 40% at 50% 80%,rgba(251,113,133,.04),transparent);
+}
+.hero-grid{
+  position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(94,234,212,.03) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(94,234,212,.03) 1px,transparent 1px);
+  background-size:60px 60px;
+  mask-image:radial-gradient(ellipse 70% 60% at 50% 40%,black,transparent);
+}
+.hero-content{position:relative;z-index:2;max-width:700px;}
+.hero h1{
+  font-family:'DM Serif Display',serif;
+  font-size:3.2em;font-weight:400;line-height:1.2;
+  background:linear-gradient(135deg,var(--accent-sky),var(--accent-blue),var(--accent-violet));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  margin-bottom:16px;letter-spacing:-.02em;
+}
+.hero-sub{font-size:1.15em;color:var(--text-secondary);margin-bottom:24px;font-weight:300;}
+.hero-badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:20px;}
+.badge{
+  padding:7px 18px;border-radius:20px;font-size:.85em;font-weight:500;
+  border:1px solid var(--border-light);background:var(--glass);
+  backdrop-filter:blur(8px);
+}
+.badge-sky{color:var(--accent-sky);border-color:rgba(94,234,212,.25);}
+.badge-violet{color:var(--accent-violet);border-color:rgba(167,139,250,.25);}
+.badge-amber{color:var(--accent-amber);border-color:rgba(251,191,36,.25);}
+.hero-meta{font-size:.78em;color:var(--text-dim);margin-top:8px;}
+
+/* ===== LAYOUT ===== */
+.container{max-width:1100px;margin:0 auto;padding:0 24px;}
+.section{padding:64px 0 48px;}
+.section-header{margin-bottom:36px;}
+.section-num{
+  font-family:'JetBrains Mono',monospace;font-size:.75em;font-weight:600;
+  color:var(--accent-sky);letter-spacing:.1em;text-transform:uppercase;
+  margin-bottom:6px;
+}
+.section-title{
+  font-family:'DM Serif Display',serif;font-size:2em;font-weight:400;
+  line-height:1.3;letter-spacing:-.01em;
+}
+.section-desc{color:var(--text-secondary);font-size:.95em;margin-top:8px;font-weight:300;}
+.divider{
+  height:1px;
+  background:linear-gradient(90deg,transparent,var(--border-light),transparent);
+  margin:0;
+}
+
+/* ===== CARDS ===== */
+.card{
+  background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:28px;transition:all .35s cubic-bezier(.4,0,.2,1);
+}
+.card:hover{
+  border-color:var(--border-light);
+  box-shadow:0 8px 40px rgba(0,0,0,.25);
+  transform:translateY(-2px);
+}
+.card-sm{padding:20px;border-radius:var(--radius-sm);}
+
+/* ===== TABLES ===== */
+.table-wrap{overflow-x:auto;margin:20px 0;border-radius:var(--radius);border:1px solid var(--border);}
+table{width:100%;border-collapse:collapse;font-size:.9em;}
+thead th{
+  background:var(--bg-elevated);padding:14px 18px;text-align:left;
+  font-weight:600;color:var(--accent-sky);white-space:nowrap;font-size:.82em;
+  letter-spacing:.03em;text-transform:uppercase;
+  border-bottom:1px solid var(--border-light);
+}
+tbody td{padding:13px 18px;border-bottom:1px solid var(--border);}
+tbody tr:hover{background:rgba(94,234,212,.02);}
+tbody tr:last-child td{border-bottom:none;}
+.mono{font-family:'JetBrains Mono',monospace;font-size:.88em;}
+.text-sky{color:var(--accent-sky);}
+.text-blue{color:var(--accent-blue);}
+.text-violet{color:var(--accent-violet);}
+.text-rose{color:var(--accent-rose);}
+.text-amber{color:var(--accent-amber);}
+.text-emerald{color:var(--accent-emerald);}
+.text-dim{color:var(--text-dim);}
+.text-secondary{color:var(--text-secondary);}
+.fw-700{font-weight:700;}
+.fw-600{font-weight:600;}
+
+/* ===== TAGS ===== */
+.tag{
+  display:inline-block;padding:3px 10px;border-radius:6px;
+  font-size:.78em;font-weight:600;letter-spacing:.02em;
+}
+.tag-green{background:rgba(52,211,153,.12);color:var(--accent-emerald);}
+.tag-red{background:rgba(251,113,133,.12);color:var(--accent-rose);}
+.tag-amber{background:rgba(251,191,36,.12);color:var(--accent-amber);}
+.tag-sky{background:rgba(94,234,212,.12);color:var(--accent-sky);}
+.tag-violet{background:rgba(167,139,250,.12);color:var(--accent-violet);}
+
+/* ===== GRIDS ===== */
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}
+@media(max-width:800px){.grid-2,.grid-3{grid-template-columns:1fr;}}
+@media(max-width:800px){.grid-4{grid-template-columns:repeat(2,1fr);}}
+
+/* ===== PRICE CARDS ===== */
+.price-card{
+  background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:28px 24px;text-align:center;position:relative;overflow:hidden;
+  transition:all .35s;
+}
+.price-card:hover{transform:translateY(-4px);box-shadow:0 12px 48px rgba(0,0,0,.3);}
+.price-card.featured{border-color:var(--accent-amber);}
+.price-card.featured::after{
+  content:'推荐';position:absolute;top:16px;right:-24px;
+  background:var(--accent-amber);color:var(--bg-deep);font-size:.7em;font-weight:700;
+  padding:3px 32px;transform:rotate(45deg);letter-spacing:.05em;
+}
+.pc-emoji{font-size:2.4em;margin-bottom:8px;}
+.pc-city{font-size:1.15em;font-weight:700;margin-bottom:14px;}
+.pc-price{
+  font-family:'JetBrains Mono',monospace;font-size:2em;font-weight:700;
+  color:var(--accent-sky);margin-bottom:2px;
+}
+.pc-label{font-size:.78em;color:var(--text-dim);margin-bottom:18px;}
+.pc-details{text-align:left;font-size:.85em;color:var(--text-secondary);line-height:1.9;}
+.pc-details strong{color:var(--text-primary);}
+.pc-row{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid var(--border);}
+.pc-row:last-child{border:none;}
+
+/* ===== CALLOUT ===== */
+.callout{
+  border-radius:var(--radius-sm);padding:20px 24px;margin:20px 0;
+  font-size:.9em;line-height:1.8;
+}
+.callout-sky{background:rgba(94,234,212,.06);border:1px solid rgba(94,234,212,.15);}
+.callout-amber{background:rgba(251,191,36,.06);border:1px solid rgba(251,191,36,.15);}
+.callout-rose{background:rgba(251,113,133,.06);border:1px solid rgba(251,113,133,.15);}
+.callout-emerald{background:rgba(52,211,153,.06);border:1px solid rgba(52,211,153,.15);}
+.callout-title{font-weight:700;margin-bottom:6px;}
+.callout-sky .callout-title{color:var(--accent-sky);}
+.callout-amber .callout-title{color:var(--accent-amber);}
+.callout-rose .callout-title{color:var(--accent-rose);}
+.callout-emerald .callout-title{color:var(--accent-emerald);}
+
+/* ===== TIMELINE ===== */
+.timeline{position:relative;padding-left:40px;margin-top:24px;}
+.timeline::before{
+  content:'';position:absolute;left:15px;top:8px;bottom:8px;width:2px;
+  background:linear-gradient(180deg,var(--accent-sky),var(--accent-blue),var(--accent-violet),var(--accent-rose),var(--accent-amber),var(--accent-emerald));
+  border-radius:2px;
+}
+.tl-item{
+  position:relative;margin-bottom:20px;padding:20px 24px;
+  background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-sm);
+  transition:all .3s;
+}
+.tl-item:hover{border-color:var(--border-light);box-shadow:0 4px 24px rgba(0,0,0,.2);}
+.tl-dot{
+  position:absolute;left:-33px;top:24px;width:12px;height:12px;
+  border-radius:50%;border:3px solid var(--bg-deep);
+}
+.tl-date{font-family:'JetBrains Mono',monospace;font-size:.78em;color:var(--accent-sky);font-weight:600;margin-bottom:4px;}
+.tl-title{font-size:1.08em;font-weight:700;margin-bottom:6px;}
+.tl-desc{font-size:.88em;color:var(--text-secondary);line-height:1.85;}
+.tl-badge{
+  display:inline-flex;align-items:center;gap:6px;
+  background:rgba(94,234,212,.08);border:1px solid rgba(94,234,212,.18);
+  border-radius:8px;padding:4px 14px;font-size:.78em;color:var(--accent-sky);
+  margin-top:10px;font-weight:500;
+}
+
+/* ===== TRANSIT CARDS ===== */
+.transit-card{
+  background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:24px;transition:all .3s;
+}
+.transit-card:hover{transform:translateY(-3px);box-shadow:0 8px 32px rgba(0,0,0,.25);}
+.transit-card.top-pick{border-color:var(--accent-amber);box-shadow:0 0 24px rgba(251,191,36,.06);}
+.tc-rank{font-size:1.6em;margin-bottom:6px;}
+.tc-route{font-weight:700;font-size:1.02em;margin-bottom:12px;}
+.tc-stat{font-size:.86em;color:var(--text-secondary);line-height:2;}
+.tc-stat strong{color:var(--text-primary);}
+
+/* ===== COST BARS ===== */
+.cost-row{display:flex;align-items:center;gap:14px;margin-bottom:14px;}
+.cost-label{width:140px;font-size:.88em;font-weight:600;text-align:right;flex-shrink:0;}
+.cost-track{flex:1;height:36px;background:var(--border);border-radius:8px;overflow:hidden;}
+.cost-fill{
+  height:100%;border-radius:8px;display:flex;align-items:center;
+  justify-content:flex-end;padding-right:14px;
+  font-family:'JetBrains Mono',monospace;font-size:.78em;font-weight:600;color:white;
+}
+.fill-1{background:linear-gradient(90deg,#60a5fa,#818cf8);}
+.fill-2{background:linear-gradient(90deg,#fb7185,#f472b6);}
+.fill-3{background:linear-gradient(90deg,#34d399,#5eead4);}
+
+/* ===== SVG CHART ===== */
+.chart-box{
+  background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:32px;margin:24px 0;
+}
+.chart-box svg{width:100%;height:auto;display:block;}
+
+/* ===== ACTION GRID ===== */
+.action-card{
+  background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-sm);
+  padding:20px;text-align:center;transition:all .3s;
+}
+.action-card:hover{border-color:var(--border-light);transform:translateY(-2px);}
+.action-card.highlight{border-color:var(--accent-amber);}
+.ac-time{font-family:'JetBrains Mono',monospace;font-size:.78em;color:var(--accent-sky);font-weight:600;}
+.ac-emoji{font-size:2em;margin:10px 0;}
+.ac-title{font-weight:700;font-size:.92em;}
+.ac-desc{font-size:.78em;color:var(--text-dim);margin-top:4px;}
+
+/* ===== VISA ===== */
+.visa-card{
+  background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-sm);
+  padding:20px;text-align:center;
+}
+.visa-icon{font-size:2.2em;margin-bottom:8px;}
+.visa-name{font-weight:700;font-size:.92em;margin-bottom:4px;}
+.visa-status{font-size:.82em;}
+
+/* ===== FOOTER ===== */
+.footer{
+  text-align:center;padding:48px 24px;font-size:.8em;color:var(--text-dim);
+  border-top:1px solid var(--border);margin-top:48px;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:none;}}
+.section{animation:fadeUp .6s ease both;}
+
+@media(max-width:640px){
+  .hero h1{font-size:2em;}
+  .pc-price{font-size:1.5em;}
+  .cost-label{width:100px;font-size:.78em;}
+  .nav-inner{height:48px;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="nav-logo">✈️ 美东之旅 2026</div>
+    <div class="nav-links">
+      <a href="#prices">机票价格</a>
+      <a href="#forecast">节日预测</a>
+      <a href="#compare">方案对比</a>
+      <a href="#transit">中转方案</a>
+      <a href="#itinerary">推荐行程</a>
+      <a href="#timing">购票策略</a>
+      <a href="#visa">签证</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <h1>2026 中秋·国庆<br>美东之旅规划</h1>
+    <div class="hero-sub">香港出发 → 华盛顿 → 纽约 → 波士顿 → 直飞回港</div>
+    <div class="hero-badges">
+      <span class="badge badge-sky">🌙 中秋 9/25 – 27</span>
+      <span class="badge badge-violet">🇨🇳 国庆 10/1 – 7</span>
+      <span class="badge badge-amber">💡 请3天假 连休13天</span>
+    </div>
+    <div class="hero-meta">数据更新 2026.04.07 ｜ 来源 Skyscanner · Expedia · Trip.com · KAYAK · Amtrak</div>
+  </div>
+</header>
+
+<div class="container">
+
+<!-- ============================================================ -->
+<!-- REPORT 1: 机票价格趋势 -->
+<!-- ============================================================ -->
+
+<section class="section" id="prices">
+  <div class="section-header">
+    <div class="section-num">Report 01</div>
+    <div class="section-title">机票价格趋势</div>
+    <div class="section-desc">2026年中秋·国庆期间，香港/深圳飞美国东岸经济舱往返含税</div>
+  </div>
+
+  <!-- 假期时间 -->
+  <div class="callout callout-sky">
+    <div class="callout-title">📅 假期时间节点</div>
+    <strong>中秋节</strong>：9/25（五）~ 9/27（日），3天不调休<br>
+    <strong>国庆节</strong>：10/1（四）~ 10/7（三），7天含调休<br>
+    <strong>黄金窗口</strong>：请假 9/28–30 共3天 → <strong>连休13天</strong>（9/25 ~ 10/7），飞美国绝佳时间段
+  </div>
+
+  <!-- 价格一览 -->
+  <h3 style="margin:32px 0 16px;font-size:1.1em;font-weight:600;">当前价格一览（截至2026年4月初）</h3>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>航线</th><th>往返最低价</th><th>直飞</th><th>推荐航司</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>香港 → 纽约</strong></td>
+          <td><span class="mono text-sky">¥6,071</span>（中转）/ <span class="mono">¥7,600</span>（直飞）</td>
+          <td><span class="tag tag-green">✅ 国泰</span></td>
+          <td>国泰航空（直飞）、菲律宾航空（最便宜）</td>
+        </tr>
+        <tr>
+          <td><strong>香港 → 华盛顿</strong></td>
+          <td><span class="mono text-sky">¥5,660</span>（中转）/ <span class="mono">¥8,800</span>（直飞）</td>
+          <td><span class="tag tag-amber">有限</span></td>
+          <td>大韩航空、韩亚航空</td>
+        </tr>
+        <tr>
+          <td><strong>深圳 → 纽约</strong></td>
+          <td><span class="mono">¥8,162 ~ ¥8,374</span></td>
+          <td><span class="tag tag-red">❌ 无</span></td>
+          <td>韩亚、大韩、阿联酋航空</td>
+        </tr>
+        <tr>
+          <td><strong>深圳 → 华盛顿</strong></td>
+          <td><span class="mono">≈¥9,500</span></td>
+          <td><span class="tag tag-red">❌ 无</span></td>
+          <td>大韩、阿联酋航空</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout callout-emerald">
+    <div class="callout-title">💰 关键发现</div>
+    <strong>香港出发比深圳便宜 ¥2,000 ~ 3,000</strong>（往返），且有直飞选项。优先选择香港出发。
+  </div>
+
+  <!-- 行业背景 -->
+  <h3 style="margin:32px 0 16px;font-size:1.1em;font-weight:600;">行业背景</h3>
+  <div class="grid-3" style="margin-bottom:20px;">
+    <div class="card card-sm" style="text-align:center;">
+      <div style="font-size:2em;margin-bottom:6px;">📊</div>
+      <div class="fw-600" style="margin-bottom:4px;">航权已满</div>
+      <div style="font-size:.85em;color:var(--text-secondary);">中美每周100班（各50班），短期无增班降价空间</div>
+    </div>
+    <div class="card card-sm" style="text-align:center;">
+      <div style="font-size:2em;margin-bottom:6px;">📉</div>
+      <div class="fw-600" style="margin-bottom:4px;">逐年回落</div>
+      <div style="font-size:.85em;color:var(--text-secondary);">2023→24降30-40%<br>2024→25降15-25%<br>2025→26降5-10%</div>
+    </div>
+    <div class="card card-sm" style="text-align:center;">
+      <div style="font-size:2em;margin-bottom:6px;">⚠️</div>
+      <div class="fw-600" style="margin-bottom:4px;">仍高于疫情前</div>
+      <div style="font-size:.85em;color:var(--text-secondary);">当前价格仍高于2019年水平约 80–120%</div>
+    </div>
+  </div>
+
+  <!-- 省钱方案排名 -->
+  <h3 style="margin:32px 0 16px;font-size:1.1em;font-weight:600;">省钱方案排名</h3>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>排名</th><th>方案</th><th>预计价格</th><th>代价</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>🥇</td><td>错峰10月中旬后出发</td><td class="mono text-emerald">¥6,000~8,000</td><td class="text-secondary">错过黄金周</td></tr>
+        <tr><td>🥈</td><td>香港出发+中转+避开9/30~10/1</td><td class="mono text-sky">¥7,000~9,000</td><td class="text-secondary">需灵活调整</td></tr>
+        <tr><td>🥉</td><td>香港出发+中转（高峰日）</td><td class="mono">¥8,500~10,000</td><td class="text-secondary">飞行20-24h</td></tr>
+        <tr><td>4</td><td>香港直飞国泰（高峰日）</td><td class="mono">¥12,000~16,000</td><td class="text-secondary">省时间但贵</td></tr>
+        <tr><td>5</td><td>深圳出发（中转）</td><td class="mono text-rose">¥11,000~18,000</td><td class="text-secondary">无直飞，选择少</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============================================================ -->
+<!-- FORECAST -->
+<!-- ============================================================ -->
+
+<section class="section" id="forecast">
+  <div class="section-header">
+    <div class="section-num">Report 01 · 续</div>
+    <div class="section-title">中秋国庆价格预测</div>
+    <div class="section-desc">9/30~10/1出发最贵，"请3天休13天"将推高需求至历史高位</div>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>航线</th><th>平时最低</th><th>节日预测价</th><th>涨幅</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>🗽 香港 → 纽约</td>
+          <td class="mono">¥6,071</td>
+          <td class="mono fw-700">¥8,500 ~ ¥14,000</td>
+          <td><span class="tag tag-red">+40% ~ 130%</span></td>
+        </tr>
+        <tr>
+          <td>🏛️ 香港 → 华盛顿</td>
+          <td class="mono">¥5,660</td>
+          <td class="mono fw-700">¥8,000 ~ ¥13,000</td>
+          <td><span class="tag tag-red">+41% ~ 130%</span></td>
+        </tr>
+        <tr>
+          <td>🗽 深圳 → 纽约</td>
+          <td class="mono">¥8,162</td>
+          <td class="mono fw-700">¥11,000 ~ ¥18,000</td>
+          <td><span class="tag tag-red">+35% ~ 120%</span></td>
+        </tr>
+        <tr>
+          <td>🏛️ 深圳 → 华盛顿</td>
+          <td class="mono">¥9,500</td>
+          <td class="mono fw-700">¥12,000 ~ ¥20,000</td>
+          <td><span class="tag tag-red">+26% ~ 110%</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 趋势预判 -->
+  <h3 style="margin:32px 0 16px;font-size:1.1em;font-weight:600;">未来6个月趋势预判</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>时间段</th><th>趋势</th><th>说明</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">2026.04 – 06</td><td><span class="tag tag-green">📉 缓慢下降</span></td><td>淡季，4-6月出发的票本身便宜</td></tr>
+        <tr><td class="mono">2026.07 – 08</td><td><span class="tag tag-amber">📈 温和上升</span></td><td>暑假出行高峰</td></tr>
+        <tr><td class="mono">2026.09 上旬</td><td><span class="tag tag-green">📉 短暂回调</span></td><td>暑假结束、开学季，需求回落</td></tr>
+        <tr><td class="mono">2026.09 中下旬</td><td><span class="tag tag-red">📈📈 快速上涨</span></td><td>中秋+国庆预热，提前15-20天开始涨</td></tr>
+        <tr><td class="mono">2026.09底 – 10初</td><td><span class="tag tag-red">🔺 全年峰值</span></td><td>黄金周最高峰</td></tr>
+        <tr><td class="mono">2026.10 中旬后</td><td><span class="tag tag-green">📉📉 大幅回落</span></td><td>节后跳水，降幅25-30%</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============================================================ -->
+<!-- REPORT 2: 行程方案对比 -->
+<!-- ============================================================ -->
+
+<section class="section" id="compare">
+  <div class="section-header">
+    <div class="section-num">Report 02</div>
+    <div class="section-title">行程方案对比</div>
+    <div class="section-desc">纽约往返 vs 开口程（华盛顿进波士顿出），9/23晚出发，10/5~7回</div>
+  </div>
+
+  <!-- 三方案总览 -->
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th></th><th>方案A 🔄 纽约往返</th><th>方案B ↘️ 波士顿→华盛顿</th><th>方案C ↗️ 华盛顿→波士顿 🏆</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="fw-600">飞行路线</td>
+          <td>香港 ⇄ 纽约</td>
+          <td>香港→波士顿<br>华盛顿→香港</td>
+          <td>香港→华盛顿<br>波士顿→香港</td>
+        </tr>
+        <tr>
+          <td class="fw-600">地面方向</td>
+          <td>纽约为大本营，辐射两城</td>
+          <td>从北到南一条线</td>
+          <td>从南到北一条线</td>
+        </tr>
+        <tr>
+          <td class="fw-600">回头路</td>
+          <td><span class="tag tag-red">⚠️ 需要</span></td>
+          <td><span class="tag tag-green">✅ 不用</span></td>
+          <td><span class="tag tag-green">✅ 不用</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 单程价格 -->
+  <h3 style="margin:32px 0 16px;font-size:1.1em;font-weight:600;">单程机票价格参考（当前平时价）</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>航段</th><th>单程最低价</th><th>直飞</th><th>备注</th></tr></thead>
+      <tbody>
+        <tr><td>香港 → 纽约</td><td class="mono">$555（≈¥4,050）</td><td><span class="tag tag-green">✅ 国泰</span></td><td class="text-secondary">直飞 $1,442</td></tr>
+        <tr><td>纽约 → 香港</td><td class="mono">$287~462（≈¥2,100~3,400）</td><td><span class="tag tag-green">✅ 国泰</span></td><td class="text-secondary">回程常便宜</td></tr>
+        <tr><td>香港 → 波士顿</td><td class="mono">$608（≈¥4,450）</td><td><span class="tag tag-green">✅ 国泰 CX812</span></td><td class="text-secondary">直飞约 $1,400+</td></tr>
+        <tr><td>波士顿 → 香港</td><td class="mono">$444~448（≈¥3,250）</td><td><span class="tag tag-green">✅ 国泰</span></td><td></td></tr>
+        <tr><td>香港 → 华盛顿</td><td class="mono">$480~499（≈¥3,500）</td><td><span class="tag tag-red">❌ 无直飞</span></td><td class="text-secondary">中转 20-28h</td></tr>
+        <tr><td>华盛顿 → 香港</td><td class="mono">$462（≈¥3,400）</td><td><span class="tag tag-red">❌ 无直飞</span></td><td class="text-secondary">中转 20-28h</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 机票总价对比 -->
+  <h3 style="margin:32px 0 16px;font-size:1.1em;font-weight:600;">机票总价对比</h3>
+  <div class="grid-2" style="margin-bottom:20px;">
+    <div>
+      <h4 style="font-size:.9em;color:var(--text-dim);margin-bottom:10px;">平时基线价（中转）</h4>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>方案</th><th>去程</th><th>回程</th><th>总计</th></tr></thead>
+          <tbody>
+            <tr><td>A. 纽约往返</td><td class="mono">¥4,050</td><td class="mono">¥2,100</td><td class="mono fw-600">¥6,150</td></tr>
+            <tr><td>B. 波士顿→华盛顿</td><td class="mono">¥4,450</td><td class="mono">¥3,400</td><td class="mono">¥7,850</td></tr>
+            <tr><td>C. 华盛顿→波士顿</td><td class="mono">¥3,500</td><td class="mono">¥3,250</td><td class="mono fw-600 text-sky">¥6,750</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div>
+      <h4 style="font-size:.9em;color:var(--text-dim);margin-bottom:10px;">中秋国庆节日预估价</h4>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>方案</th><th>去程</th><th>回程</th><th>总计</th></tr></thead>
+          <tbody>
+            <tr><td>A</td><td class="mono">¥6k~10k</td><td class="mono">¥4k~7k</td><td class="mono fw-600">¥10k~17k</td></tr>
+            <tr><td>B</td><td class="mono">¥6.5k~10k</td><td class="mono">¥5.5k~8k</td><td class="mono">¥12k~18k</td></tr>
+            <tr><td>C</td><td class="mono">¥5k~8k</td><td class="mono">¥5k~8k</td><td class="mono fw-600 text-sky">¥10k~16k</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- 地面交通 -->
+  <h3 style="margin:32px 0 16px;font-size:1.1em;font-weight:600;">美东城际交通（Amtrak火车）</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>区间</th><th>Northeast Regional</th><th>Acela 高速</th><th>大巴（备选）</th></tr></thead>
+      <tbody>
+        <tr><td>波士顿 → 纽约</td><td class="mono">4h15m / $49~150</td><td class="mono">3h30m / $80~250</td><td class="mono text-dim">4.5h / $15~40</td></tr>
+        <tr><td>纽约 → 华盛顿</td><td class="mono">3h30m / $49~120</td><td class="mono">2h50m / $80~200</td><td class="mono text-dim">4.5h / $15~35</td></tr>
+        <tr><td>波士顿 → 华盛顿（直达）</td><td class="mono">7h40m / $57~350</td><td class="mono">6h38m / $150~400</td><td class="mono text-dim">10h+ / $30~60</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>方案</th><th>需要的城际交通</th><th>费用</th><th>耗时</th></tr></thead>
+      <tbody>
+        <tr><td>A. 纽约往返</td><td>纽约↔波士顿 + 纽约↔华盛顿（4段）</td><td class="mono">$200~500</td><td class="mono text-rose">14~16h</td></tr>
+        <tr><td>B. 波士顿→华盛顿</td><td>波士顿→纽约→华盛顿（2段）</td><td class="mono">$100~250</td><td class="mono text-emerald">7~8h</td></tr>
+        <tr><td>C. 华盛顿→波士顿</td><td>华盛顿→纽约→波士顿（2段）</td><td class="mono">$100~250</td><td class="mono text-emerald">7~8h</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 综合费用 -->
+  <h3 style="margin:32px 0 16px;font-size:1.1em;font-weight:600;">综合费用对比</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>项目</th><th>A. 纽约往返</th><th>B. 波士顿→华盛顿</th><th>C. 华盛顿→波士顿 🏆</th></tr></thead>
+      <tbody>
+        <tr><td>机票（节日预估）</td><td class="mono">¥10,000~17,000</td><td class="mono">¥12,000~18,000</td><td class="mono">¥10,000~16,000</td></tr>
+        <tr><td>城际交通</td><td class="mono">¥1,500~3,650</td><td class="mono">¥730~1,825</td><td class="mono text-emerald">¥730~1,825</td></tr>
+        <tr><td>交通耗时</td><td class="mono text-rose">14~16h</td><td class="mono text-emerald">7~8h</td><td class="mono text-emerald">7~8h</td></tr>
+        <tr><td>回头路</td><td><span class="tag tag-red">有</span></td><td><span class="tag tag-green">无</span></td><td><span class="tag tag-green">无</span></td></tr>
+        <tr style="background:rgba(94,234,212,.04);">
+          <td class="fw-700">总计（机票+交通）</td>
+          <td class="mono fw-700">¥11,500~20,650</td>
+          <td class="mono fw-700">¥12,730~19,825</td>
+          <td class="mono fw-700 text-sky">¥10,730~17,825 🏆</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Cost bars -->
+  <div style="margin:28px 0;">
+    <div class="cost-row">
+      <div class="cost-label">A. 纽约往返</div>
+      <div class="cost-track"><div class="cost-fill fill-1" style="width:88%;">¥11,500 ~ 20,650</div></div>
+    </div>
+    <div class="cost-row">
+      <div class="cost-label">B. 波→华</div>
+      <div class="cost-track"><div class="cost-fill fill-2" style="width:84%;">¥12,730 ~ 19,825</div></div>
+    </div>
+    <div class="cost-row">
+      <div class="cost-label text-amber">C. 华→波 🏆</div>
+      <div class="cost-track"><div class="cost-fill fill-3" style="width:76%;">¥10,730 ~ 17,825</div></div>
+    </div>
+  </div>
+
+  <!-- 结论 -->
+  <div class="callout callout-amber">
+    <div class="callout-title">🏆 为什么方案C（华盛顿进→波士顿出）最优？</div>
+    <strong>💰 总费用最低</strong>：机票+交通 ¥10,730~17,825<br>
+    <strong>🗺️ 不走回头路</strong>：华盛顿→纽约→波士顿，一条直线南→北<br>
+    <strong>⏰ 省7~8小时</strong>：比纽约往返少坐2段火车<br>
+    <strong>🍂 行程递增</strong>：旅行体验越来越嗨<br>
+    <strong>🍁 完美收尾</strong>：10月初到波士顿赶上新英格兰秋叶季！<br><br>
+    <strong>唯一劣势</strong>：去程飞华盛顿需中转（无直飞），但经旧金山转机仅需19-21小时，可接受。
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============================================================ -->
+<!-- REPORT 3: 中转方案 -->
+<!-- ============================================================ -->
+
+<section class="section" id="transit">
+  <div class="section-header">
+    <div class="section-num">Report 03</div>
+    <div class="section-title">去程中转方案</div>
+    <div class="section-desc">香港→华盛顿无直飞，以下是各中转地的完整对比（含签证、时长、费用）</div>
+  </div>
+
+  <!-- 全量对比表 -->
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>方案</th><th>中转地</th><th>航司</th><th>总耗时</th><th>中转停留</th><th>额外签证</th><th>参考价（单程）</th></tr></thead>
+      <tbody>
+        <tr style="background:rgba(251,191,36,.04);">
+          <td class="fw-600">🥇 经旧金山/洛杉矶</td>
+          <td>🇺🇸 美国境内</td>
+          <td>国泰/国航+美联航</td>
+          <td class="mono text-emerald fw-600">18~22h</td>
+          <td class="mono text-emerald">2~4h</td>
+          <td><span class="tag tag-green">不需要</span></td>
+          <td class="mono">$500~700</td>
+        </tr>
+        <tr>
+          <td class="fw-600">🥈 经多哈</td>
+          <td>🇶🇦 卡塔尔</td>
+          <td>卡塔尔航空</td>
+          <td class="mono">22~26h</td>
+          <td class="mono">3~6h</td>
+          <td><span class="tag tag-green">免签30天</span></td>
+          <td class="mono text-emerald">$480~650</td>
+        </tr>
+        <tr>
+          <td class="fw-600">🥉 经首尔仁川</td>
+          <td>🇰🇷 韩国</td>
+          <td>大韩/韩亚</td>
+          <td class="mono">20~24h</td>
+          <td class="mono">2~5h</td>
+          <td><span class="tag tag-green">持美签免签30天</span></td>
+          <td class="mono">$500~700</td>
+        </tr>
+        <tr>
+          <td>4️⃣ 经东京羽田</td>
+          <td>🇯🇵 日本</td>
+          <td>日航/全日空</td>
+          <td class="mono">20~24h</td>
+          <td class="mono">2~6h</td>
+          <td><span class="tag tag-amber">羽田24h内可 / 成田当天须走</span></td>
+          <td class="mono">$550~750</td>
+        </tr>
+        <tr>
+          <td>5️⃣ 经北京</td>
+          <td>🇨🇳 中国大陆</td>
+          <td>国航</td>
+          <td class="mono">20~28h</td>
+          <td class="mono text-rose">4~10h</td>
+          <td><span class="tag tag-green">不需要（中国公民）</span></td>
+          <td class="mono">$450~600</td>
+        </tr>
+        <tr>
+          <td>6️⃣ 经迪拜</td>
+          <td>🇦🇪 阿联酋</td>
+          <td>阿联酋航空</td>
+          <td class="mono">24~28h</td>
+          <td class="mono">3~6h</td>
+          <td><span class="tag tag-green">免签30天</span></td>
+          <td class="mono">$500~700</td>
+        </tr>
+        <tr style="opacity:.5;">
+          <td>❌ 经马尼拉</td>
+          <td>🇵🇭 菲律宾</td>
+          <td>菲律宾航空</td>
+          <td class="mono text-rose">26~32h</td>
+          <td class="mono text-rose">6~14h</td>
+          <td><span class="tag tag-amber">持美签可免签7天</span></td>
+          <td class="mono">最便宜但太久</td>
+        </tr>
+        <tr style="opacity:.5;">
+          <td>❌ 经台北</td>
+          <td>台湾</td>
+          <td>长荣/华航</td>
+          <td>—</td>
+          <td>—</td>
+          <td><span class="tag tag-red">大陆护照不可</span></td>
+          <td>不适用</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- TOP 3 中转详情 -->
+  <h3 style="margin:32px 0 16px;font-size:1.1em;font-weight:600;">推荐中转方案详情</h3>
+  <div class="grid-3">
+    <div class="transit-card top-pick">
+      <div class="tc-rank">🥇</div>
+      <div class="tc-route">经旧金山/洛杉矶</div>
+      <div style="font-size:.82em;color:var(--text-dim);margin-bottom:12px;">香港→旧金山(11h)→中转2-4h→华盛顿(5.5h)</div>
+      <div class="tc-stat">
+        <strong>总耗时</strong>：18~22小时<br>
+        <strong>中转等待</strong>：2~4小时<br>
+        <strong>额外签证</strong>：<span class="tag tag-green">不需要</span><br>
+        <strong>行李</strong>：联程可直挂到华盛顿<br>
+        <strong>费用</strong>：$500~800
+      </div>
+    </div>
+    <div class="transit-card">
+      <div class="tc-rank">🥈</div>
+      <div class="tc-route">经多哈（卡塔尔航空）</div>
+      <div style="font-size:.82em;color:var(--text-dim);margin-bottom:12px;">香港→多哈(9h)→中转3-6h→华盛顿(14h)</div>
+      <div class="tc-stat">
+        <strong>总耗时</strong>：22~26小时<br>
+        <strong>额外签证</strong>：<span class="tag tag-green">免签30天</span><br>
+        <strong>价格</strong>：常最便宜（$480起）<br>
+        <strong>福利</strong>：超8h可申请免费酒店<br>
+        <strong>服务</strong>：卡塔尔航空一流
+      </div>
+    </div>
+    <div class="transit-card">
+      <div class="tc-rank">🥉</div>
+      <div class="tc-route">经首尔仁川</div>
+      <div style="font-size:.82em;color:var(--text-dim);margin-bottom:12px;">香港→首尔(4h)→中转2-5h→华盛顿(14h)</div>
+      <div class="tc-stat">
+        <strong>总耗时</strong>：20~24小时<br>
+        <strong>额外签证</strong>：<span class="tag tag-green">持美签免签30天</span><br>
+        <strong>亮点</strong>：仁川机场设施顶级<br>
+        <strong>注意</strong>：首尔→华盛顿14h较长
+      </div>
+    </div>
+  </div>
+
+  <!-- 航司组合 -->
+  <h3 style="margin:32px 0 16px;font-size:1.1em;font-weight:600;">首选方案航司组合</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>去程段1（香港→美西）</th><th>去程段2（美西→华盛顿）</th><th>总价参考</th></tr></thead>
+      <tbody>
+        <tr><td>国泰 香港→旧金山（直飞）</td><td>美联航 旧金山→华盛顿</td><td class="mono">$550~800</td></tr>
+        <tr><td>国航 香港→洛杉矶（直飞）</td><td>美航 洛杉矶→华盛顿</td><td class="mono">$500~700</td></tr>
+        <tr><td>美联航 香港→旧金山（直飞）</td><td>美联航 旧金山→华盛顿</td><td class="mono">$550~750</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 回程 -->
+  <div class="callout callout-emerald">
+    <div class="callout-title">✅ 回程无需中转！</div>
+    波士顿有 <strong>国泰航空 CX813 直飞香港</strong>，每周7班，仅需 <strong>15小时20分钟</strong>。回程一步到家！<br><br>
+    <div class="table-wrap" style="margin:12px 0 0;">
+      <table>
+        <thead><tr><th>回程方案</th><th>路线</th><th>耗时</th><th>签证</th></tr></thead>
+        <tbody>
+          <tr><td class="fw-600">🏆 国泰直飞</td><td>波士顿 → 香港</td><td class="mono text-emerald fw-600">15h20m</td><td><span class="tag tag-green">不需要</span></td></tr>
+          <tr><td>备选</td><td>波士顿 → 首尔 → 香港（大韩）</td><td class="mono">20~24h</td><td>首尔免签</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============================================================ -->
+<!-- ITINERARY -->
+<!-- ============================================================ -->
+
+<section class="section" id="itinerary">
+  <div class="section-header">
+    <div class="section-num">最终方案</div>
+    <div class="section-title">推荐行程安排</div>
+    <div class="section-desc">华盛顿进 → 纽约 → 波士顿出，12~13天完美环线</div>
+  </div>
+
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-dot" style="background:var(--accent-sky);"></div>
+      <div class="tl-date">9/23（三）晚</div>
+      <div class="tl-title">✈️ 香港出发</div>
+      <div class="tl-desc">香港 → 旧金山（国泰直飞 11h）→ 中转 2-4h（入境美国）→ 华盛顿（美联航 5.5h）<br>9/24 到达华盛顿，总耗时约 19-21小时</div>
+      <div class="tl-badge">🛫 国泰+美联航 · 经旧金山 · 中转仅2-4h</div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot" style="background:var(--accent-blue);"></div>
+      <div class="tl-date">9/24 ~ 9/27（4天）</div>
+      <div class="tl-title">🏛️ 华盛顿特区</div>
+      <div class="tl-desc">
+        • 史密森尼博物馆群（全部免费！航空航天、自然历史、美国历史…）<br>
+        • 国家广场、国会山、白宫、林肯纪念堂<br>
+        • 阿灵顿国家公墓、乔治城漫步
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot" style="background:var(--accent-violet);"></div>
+      <div class="tl-date">9/28（一）</div>
+      <div class="tl-title">🚄 火车前往纽约</div>
+      <div class="tl-desc">Amtrak Northeast Regional 3.5小时 / Acela 高速 2小时50分</div>
+      <div class="tl-badge">🚄 Amtrak $49~200 · 华盛顿 Union Station → 纽约 Penn Station</div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot" style="background:var(--accent-rose);"></div>
+      <div class="tl-date">9/28 ~ 10/2（5~6天）</div>
+      <div class="tl-title">🗽 纽约</div>
+      <div class="tl-desc">
+        • 曼哈顿：时代广场、中央公园、第五大道、大都会博物馆<br>
+        • 自由女神像、布鲁克林桥、DUMBO<br>
+        • 百老汇音乐剧、Chelsea Market、高线公园<br>
+        • SoHo / Williamsburg 逛街购物
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot" style="background:var(--accent-amber);"></div>
+      <div class="tl-date">10/3（六）</div>
+      <div class="tl-title">🚄 火车前往波士顿</div>
+      <div class="tl-desc">Amtrak 约4小时 / 也可选大巴（更便宜 $15-40）</div>
+      <div class="tl-badge">🚄 Amtrak $49~150 · 纽约 Penn Station → 波士顿 South Station</div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot" style="background:var(--accent-emerald);"></div>
+      <div class="tl-date">10/3 ~ 10/5（3天）</div>
+      <div class="tl-title">🎓 波士顿 🍁</div>
+      <div class="tl-desc">
+        • 自由之路（Freedom Trail）、法尼尔厅<br>
+        • 哈佛大学、MIT 校园漫步<br>
+        • 查尔斯河秋景 🍂（10月初正值新英格兰秋叶季开端！）<br>
+        • 龙虾大餐 🦞、Quincy Market
+      </div>
+    </div>
+
+    <div class="tl-item" style="border-color:var(--accent-sky);">
+      <div class="tl-dot" style="background:var(--accent-sky);"></div>
+      <div class="tl-date">10/5（一）或 10/6</div>
+      <div class="tl-title">✈️ 波士顿直飞回香港</div>
+      <div class="tl-desc">国泰航空 CX813 直飞，仅需 15小时20分钟到家 🏠</div>
+      <div class="tl-badge">🛫 国泰直飞 15h20m · 最舒服的回程</div>
+    </div>
+  </div>
+
+  <!-- 行程优势 -->
+  <div class="table-wrap" style="margin-top:28px;">
+    <table>
+      <thead><tr><th>指标</th><th>数据</th></tr></thead>
+      <tbody>
+        <tr><td>去程总耗时</td><td class="mono">~19-21h（经旧金山，短中转）</td></tr>
+        <tr><td>回程总耗时</td><td class="mono text-emerald fw-600">~15h20m（波士顿国泰直飞！）</td></tr>
+        <tr><td>额外签证</td><td class="fw-600">零，全程不需要</td></tr>
+        <tr><td>中转等待</td><td>去程仅 2-4 小时，不折腾</td></tr>
+        <tr><td>回头路</td><td>无，一条线南→北走完</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============================================================ -->
+<!-- TIMING -->
+<!-- ============================================================ -->
+
+<section class="section" id="timing">
+  <div class="section-header">
+    <div class="section-num">购票策略</div>
+    <div class="section-title">什么时候买票最划算？</div>
+    <div class="section-desc">国际机票定价是 U型曲线，不是越早买越便宜</div>
+  </div>
+
+  <!-- U curve -->
+  <div class="chart-box">
+    <svg viewBox="0 0 640 240" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="cg" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#5eead4"/>
+          <stop offset="40%" stop-color="#34d399"/>
+          <stop offset="100%" stop-color="#fb7185"/>
+        </linearGradient>
+        <linearGradient id="af" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="rgba(52,211,153,.15)"/>
+          <stop offset="100%" stop-color="transparent"/>
+        </linearGradient>
+      </defs>
+      <!-- Grid -->
+      <line x1="70" y1="30" x2="70" y2="190" stroke="#1e293b" stroke-width="1"/>
+      <line x1="70" y1="190" x2="600" y2="190" stroke="#1e293b" stroke-width="1"/>
+      <line x1="70" y1="80" x2="600" y2="80" stroke="#1e293b" stroke-width=".5" stroke-dasharray="4"/>
+      <line x1="70" y1="140" x2="600" y2="140" stroke="#1e293b" stroke-width=".5" stroke-dasharray="4"/>
+      <!-- Area fill -->
+      <path d="M 90 70 C 160 85,230 160,340 168 C 410 170,460 160,530 85 L 580 45 L 580 190 L 90 190 Z" fill="url(#af)"/>
+      <!-- U curve -->
+      <path d="M 90 70 C 160 85,230 160,340 168 C 410 170,460 160,530 85 L 580 45" fill="none" stroke="url(#cg)" stroke-width="3" stroke-linecap="round"/>
+      <!-- Lowest point -->
+      <circle cx="340" cy="168" r="7" fill="#34d399"/>
+      <circle cx="340" cy="168" r="12" fill="none" stroke="#34d399" stroke-width="1" opacity=".4"/>
+      <!-- Now dot -->
+      <circle cx="90" cy="70" r="5" fill="#5eead4"/>
+      <!-- Labels -->
+      <text x="90" y="58" text-anchor="middle" fill="#5eead4" font-size="10" font-weight="600" font-family="JetBrains Mono,monospace">📍 现在</text>
+      <text x="340" y="155" text-anchor="middle" fill="#34d399" font-size="10" font-weight="700" font-family="Outfit,sans-serif">最低点 ✨</text>
+      <!-- X labels -->
+      <text x="90" y="210" text-anchor="middle" fill="#64748b" font-size="9.5" font-family="JetBrains Mono,monospace">4月</text>
+      <text x="170" y="210" text-anchor="middle" fill="#64748b" font-size="9.5" font-family="JetBrains Mono,monospace">5月</text>
+      <text x="250" y="210" text-anchor="middle" fill="#64748b" font-size="9.5" font-family="JetBrains Mono,monospace">6月底促销</text>
+      <text x="340" y="210" text-anchor="middle" fill="#34d399" font-size="9.5" font-weight="700" font-family="JetBrains Mono,monospace">7月底~8月中 🎯</text>
+      <text x="460" y="210" text-anchor="middle" fill="#64748b" font-size="9.5" font-family="JetBrains Mono,monospace">8月底</text>
+      <text x="560" y="210" text-anchor="middle" fill="#fb7185" font-size="9.5" font-family="JetBrains Mono,monospace">9月(太晚)</text>
+      <!-- Y labels -->
+      <text x="60" y="74" text-anchor="end" fill="#64748b" font-size="9" font-family="Outfit,sans-serif">高</text>
+      <text x="60" y="144" text-anchor="end" fill="#64748b" font-size="9" font-family="Outfit,sans-serif">中</text>
+      <text x="60" y="172" text-anchor="end" fill="#64748b" font-size="9" font-family="Outfit,sans-serif">低</text>
+    </svg>
+  </div>
+
+  <!-- Why not now -->
+  <div class="callout callout-amber">
+    <div class="callout-title">⚠️ 为什么不建议现在（4月）就买？</div>
+    <strong>1. 动态调价</strong>：航司在出发前2-3个月会根据上座率释放更低价舱位<br>
+    <strong>2. 季度末促销</strong>：6月底航司冲业绩，有促销覆盖9-10月出发的票<br>
+    <strong>3. 退改风险</strong>：太早买退改签费高（¥1,000-3,000/人），行程有变就套住了<br><br>
+    <strong>唯一例外</strong>：看到明显 bug 价（如往返低于 ¥5,000），不管什么时候都直接锁 🔒
+  </div>
+
+  <!-- Action timeline -->
+  <h3 style="margin:28px 0 16px;font-size:1.1em;font-weight:600;">操作时间表</h3>
+  <div class="grid-4" style="margin-bottom:20px;">
+    <div class="action-card">
+      <div class="ac-time">现在（4月）</div>
+      <div class="ac-emoji">🔔</div>
+      <div class="ac-title">设价格提醒</div>
+      <div class="ac-desc">记录基线价<br>香港→纽约 ¥6,071</div>
+    </div>
+    <div class="action-card">
+      <div class="ac-time">5 ~ 6月</div>
+      <div class="ac-emoji">👀</div>
+      <div class="ac-title">观望等促销</div>
+      <div class="ac-desc">6月底航司<br>季度冲业绩</div>
+    </div>
+    <div class="action-card highlight">
+      <div class="ac-time">7月底 ~ 8月中</div>
+      <div class="ac-emoji">🎯</div>
+      <div class="ac-title">果断下单！</div>
+      <div class="ac-desc">最佳购票窗口<br>提前45-60天</div>
+    </div>
+    <div class="action-card">
+      <div class="ac-time">8月底后</div>
+      <div class="ac-emoji">⚠️</div>
+      <div class="ac-title">别再等了</div>
+      <div class="ac-desc">价格快速攀升<br>越晚越贵</div>
+    </div>
+  </div>
+
+  <!-- Purchase tips -->
+  <div class="callout callout-sky">
+    <div class="callout-title">💡 购票小技巧</div>
+    • <strong>最佳下单日</strong>：周二下午3点后 或 周三全天，价格通常最低<br>
+    • <strong>深夜特价</strong>：凌晨1-6点算法活跃度低，可能出现低价漏洞<br>
+    • <strong>多平台比价</strong>：携程、去哪儿、飞猪、Skyscanner、Google Flights 交叉比较<br>
+    • <strong>9/23周三晚出发</strong>：比中秋当天（9/25周五）出发便宜不少，选这个时间点很聪明 👍
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============================================================ -->
+<!-- VISA -->
+<!-- ============================================================ -->
+
+<section class="section" id="visa">
+  <div class="section-header">
+    <div class="section-num">签证需求</div>
+    <div class="section-title">你需要准备什么证件？</div>
+  </div>
+
+  <div class="grid-4">
+    <div class="visa-card">
+      <div class="visa-icon">🇺🇸</div>
+      <div class="visa-name">美国签证 B1/B2</div>
+      <div class="visa-status text-amber fw-600">✅ 必须持有</div>
+    </div>
+    <div class="visa-card">
+      <div class="visa-icon">🇭🇰</div>
+      <div class="visa-name">港澳通行证</div>
+      <div class="visa-status text-amber fw-600">✅ 从深圳过关需要</div>
+    </div>
+    <div class="visa-card">
+      <div class="visa-icon">🔀</div>
+      <div class="visa-name">中转国签证</div>
+      <div class="visa-status text-emerald fw-600">❌ 不需要</div>
+    </div>
+    <div class="visa-card">
+      <div class="visa-icon">🇯🇵🇰🇷</div>
+      <div class="visa-name">日韩签证</div>
+      <div class="visa-status text-emerald fw-600">❌ 不涉及</div>
+    </div>
+  </div>
+  <div style="font-size:.85em;color:var(--text-dim);margin-top:14px;">
+    * 经旧金山中转方案：全程在美国境内转机，不涉及任何第三国签证
+  </div>
+</section>
+
+</div><!-- /container -->
+
+<footer class="footer">
+  数据来自 Skyscanner、Expedia、Trip.com、KAYAK、Amtrak 等公开平台，价格随时变化<br>
+  建议在多个平台比价后再下单 · 机票价格受燃油附加费、汇率波动、突发事件等影响<br><br>
+  报告生成于 2026年4月7日 ✈️
+</footer>
+
+</body>
+</html>
